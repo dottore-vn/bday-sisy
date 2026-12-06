@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#14111f" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="stylesheet" href="src/css/base.css" />
+  <link rel="stylesheet" href="src/css/game.css" />
+  <link rel="stylesheet" href="src/css/card.css" />
+  <title>Feliz Aniversário!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <canvas id="game"></canvas>
+
+  <div class="hint" id="hint">👆 Toque na tela ou use as setas</div>
+
+  <div class="controls" id="controls">
+    <div class="ctrl-btn" id="btnLeft" aria-label="Andar para a esquerda">◀</div>
+    <div class="ctrl-btn" id="btnRight" aria-label="Andar para a direita">▶</div>
+  </div>
+
+  <div class="card-overlay" id="cardOverlay">
+    <div class="card">
+      <svg class="card-bunting" viewBox="0 0 460 36" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,4 Q115,24 230,10 Q345,24 460,4" fill="none" stroke="rgba(246,200,114,0.45)" stroke-width="1.5"/>
+        <polygon points="34,11 48,13 39,25" fill="#e86888"/>
+        <polygon points="78,16 92,17 84,29" fill="#f6c872"/>
+        <polygon points="124,18 138,17 132,29" fill="#b983ff"/>
+        <polygon points="170,15 184,13 178,25" fill="#e86888"/>
+        <polygon points="223,11 237,11 230,23" fill="#f6c872"/>
+        <polygon points="276,13 290,15 282,25" fill="#b983ff"/>
+        <polygon points="322,17 336,18 328,29" fill="#e86888"/>
+        <polygon points="368,17 382,16 376,29" fill="#f6c872"/>
+        <polygon points="412,13 426,11 421,25" fill="#b983ff"/>
+      </svg>
+
+      <div class="card-corner tl"></div>
+      <div class="card-corner tr"></div>
+      <div class="card-corner bl"></div>
+      <div class="card-corner br"></div>
+
+      <div class="card-sparkles" aria-hidden="true">
+        <span class="sparkle">✦</span>
+        <span class="sparkle">✧</span>
+        <span class="sparkle">✦</span>
+        <span class="sparkle">✧</span>
+        <span class="sparkle">•</span>
+        <span class="sparkle">•</span>
+      </div>
+
+      <div class="card-badge">✦ Especial de Aniversário ✦</div>
+
+      <div class="card-icon-wrap">
+        <span class="card-icon">🎂</span>
+      </div>
+
+      <h1 id="cardTitle"></h1>
+
+      <div class="card-divider" aria-hidden="true">
+        <span></span>
+        <i>✦</i>
+        <span></span>
+      </div>
+
+      <p id="cardBody"></p>
+      <div class="signature" id="cardSignature"></div>
+      <button class="replay-btn" id="replayBtn">Jogar novamente</button>
+    </div>
+  </div>
+  <script src="src/js/config.js"></script>
+  <script src="src/js/game.js"></script>
+  <script src="src/js/canvas.js"></script>
+</body>
+</html>
